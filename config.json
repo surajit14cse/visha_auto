@@ -1,0 +1,109 @@
+{
+  "_comment": "VISHA AUTO — IVAC Bangladesh | Indian Tourist Visa Configuration",
+
+  "portal": {
+    "name": "IVAC Bangladesh",
+    "base_url": "https://www.ivacbd.com",
+    "login_url": "https://www.ivacbd.com/login",
+    "appointment_url": "https://www.ivacbd.com/appointment",
+    "confirmation_url": "https://www.ivacbd.com/appointment/confirmation",
+    "visa_form_url": "https://indianvisa-bangladesh.nic.in/visa/Registration",
+    "country_of_application": "India",
+    "visa_category": "Tourist Visa",
+    "visa_sub_category": "Single Entry",
+    "visa_center": "Dhaka",
+    "appointment_type": "Individual",
+    "port_of_arrival_india": "Kolkata",
+    "login_selectors": {
+      "username": ["input[name=\"email\"]", "input[type=\"email\"]", "input[name=\"username\"]", "#email", "#username", "input[name=\"user_email\"]", "input[id=\"email\"]"],
+      "password": ["input[name=\"password\"]", "input[type=\"password\"]", "#password", "input[id=\"password\"]"],
+      "submit": ["button[type=\"submit\"]", "input[type=\"submit\"]", "button:has-text(\"Login\")", "button:has-text(\"Sign In\")"]
+    }
+  },
+
+
+  "applicant": {
+    "title": "Mr",
+    "first_name": "YOUR_FIRST_NAME",
+    "last_name": "YOUR_LAST_NAME",
+    "date_of_birth": "1990-05-15",
+    "nationality": "Bangladeshi",
+    "gender": "Male",
+    "religion": "Islam",
+    "marital_status": "Single",
+    "education": "Graduate",
+    "identification_mark": "NIL",
+    "phone": "+8801700000000",
+    "email": "your_email@gmail.com",
+    "father_name": "YOUR_FATHER_NAME",
+    "mother_name": "YOUR_MOTHER_NAME",
+    "spouse_name": "",
+    "visited_india_before": "No",
+    "port_of_arrival_india": "Kolkata",
+    "web_file_number": "",
+    "passport": {
+      "number": "YOUR_PASSPORT_NUMBER",
+      "issue_date": "2020-01-10",
+      "expiry_date": "2030-01-09",
+      "issue_country": "Bangladesh",
+      "issue_place": "Dhaka"
+    },
+    "address": {
+      "street": "123 Your Street",
+      "city": "Dhaka",
+      "state": "Dhaka Division",
+      "postal_code": "1200",
+      "country": "Bangladesh"
+    }
+  },
+
+  "scanner": {
+    "_comment": "IVAC now auto-assigns slots (since July 2026). Poll to monitor submission status.",
+    "poll_interval_min_seconds": 30,
+    "poll_interval_max_seconds": 90,
+    "max_retries": 10,
+    "backoff_base_seconds": 2,
+    "preferred_dates": {
+      "earliest": "2026-08-01",
+      "latest": "2026-12-31"
+    },
+    "preferred_times": [],
+    "num_applicants": 1
+  },
+
+  "browser": {
+    "headless": false,
+    "slow_mo_ms": 0,
+    "default_timeout_ms": 30000,
+    "viewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "locale": "en-BD",
+    "timezone": "Asia/Dhaka"
+  },
+
+  "captcha": {
+    "provider": "2captcha",
+    "max_wait_seconds": 120,
+    "retry_attempts": 3
+  },
+
+  "session": {
+    "cookie_file": "logs/session_cookies.json",
+    "keepalive_interval_seconds": 120,
+    "session_timeout_seconds": 900
+  },
+
+  "notifications": {
+    "telegram_enabled": true,
+    "send_screenshots": true,
+    "screenshot_dir": "logs/screenshots"
+  },
+
+  "logging": {
+    "log_file": "logs/app.log",
+    "max_bytes": 10485760,
+    "backup_count": 5
+  }
+}

@@ -1,0 +1,38 @@
+# ============================================================
+#  VISHA AUTO — Python Dependencies
+#  Install with: pip install -r requirements.txt
+#  Then run:     playwright install chromium
+# ============================================================
+
+# --- Core Automation ---
+playwright>=1.44.0
+playwright-stealth>=1.0.6
+
+# --- Async HTTP ---
+aiohttp>=3.9.5
+httpx>=0.27.0
+
+# --- Configuration & Environment ---
+python-dotenv>=1.0.1
+pydantic>=2.7.0           # config validation
+
+# --- Telegram Notifications ---
+python-telegram-bot>=21.3
+
+# --- Captcha Solvers ---
+2captcha-python>=1.2.4
+capsolver>=1.0.6
+
+# --- Email / OTP ---
+google-api-python-client>=2.131.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+
+# --- Utilities ---
+tenacity>=8.3.0            # retry / exponential backoff
+fake-useragent>=1.5.1      # user-agent rotation
+Pillow>=10.3.0             # screenshot processing
+colorlog>=6.8.2            # colored console logs
+
+# --- PDF Extraction ---
+pdfplumber>=0.11.0         # PDF text extraction for passport/document parsing

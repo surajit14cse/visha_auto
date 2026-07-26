@@ -1,0 +1,14 @@
+2026-07-26 15:28:42 [INFO    ] utils.logger — Logger initialised | level=INFO | file=logs/app.log
+Traceback (most recent call last):
+  File "C:\Users\Big-Boss\Documents\visha_auto\main.py", line 53, in <module>
+    from utils.config_loader import cfg, env
+  File "C:\Users\Big-Boss\Documents\visha_auto\utils\config_loader.py", line 288, in <module>
+    cfg: AppConfig = _load_config(_PROJECT_ROOT / "config.json")
+                     ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Big-Boss\Documents\visha_auto\utils\config_loader.py", line 283, in _load_config
+    return AppConfig.from_dict(raw)
+           ~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Big-Boss\Documents\visha_auto\utils\config_loader.py", line 233, in from_dict
+    portal=PortalConfig(**{k: v for k, v in p.items() if not k.startswith("_")}),
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: PortalConfig.__init__() got an unexpected keyword argument 'visa_form_url'

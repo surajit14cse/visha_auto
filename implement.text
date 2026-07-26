@@ -1,0 +1,28 @@
+Act as an expert Full-Stack Software Engineer and Web Automation Specialist. I want to build a highly robust, stealthy, and production-ready Visa Application Appointment Tracker and Auto-Booking System using Python. 
+
+The system must be designed to bypass advanced anti-bot protections (like Cloudflare, Akamai, or Turnstile) used by major visa portals (such as VFS Global, BLS, or TLScontact).
+
+Please provide a complete architectural guide, file structure, and clean, modular Python source code based on the following technical requirements:
+
+### 1. Core Technical Stack
+- Language: Python 3.10+
+- Automation Framework: Playwright (Python async API) for high performance and better handling of dynamic contexts.
+- Anti-Bot Bypass: Integration of playwright-stealth, custom user-agent rotation, and human-like interactions (randomized delays, smooth mouse movements, natural typing speed).
+- Proxy Management: Support for authenticated rotating residential proxies.
+
+### 2. System Modules & Features Required
+- Configuration & Data Layer: Use a `config.json` or `.env` file to store credentials, target visa center details, application types, proxy credentials, and user data (Passport details, Name, DOB, etc.) for auto-filling.
+- Session Management & Keep-Alive: Script must log in, handle dashboard navigation, and implement a keep-alive mechanism to prevent automatic session timeouts.
+- Slot Scanner Loop: An asynchronous loop that constantly or at randomized intervals checks for available appointment slots.
+- Auto Form Fill-up: Once a slot is available, the script must instantly pull user data from the config and fill out the visa application forms.
+- OTP & Captcha Handling:
+  * Implement an abstract placeholder or integration logic for Captcha Solving APIs (e.g., 2Captcha, CapSolver) to handle Turnstile/reCAPTCHA.
+  * Use Python's `imaplib` or Gmail API to automatically read and extract OTPs from the user's email inbox in real-time when prompted during login or submission.
+- Real-time Notification System: Integrate Telegram Bot API to send instant alerts with logs, screenshots of available slots, or success summaries.
+
+### 3. Error Handling & Robustness
+- Implement strict try-except blocks with detailed logging using Python's `logging` module.
+- Retries with exponential backoff if the portal crashes or throws a 403/502 error.
+- Graceful recovery if a proxy connection fails.
+
+Please structure the response by explaining the project directory architecture first, followed by the specific code implementations for each module (e.g., config setup, main automation logic, email/OTP reader, and notification handler). Write production-grade, well-commented code.
